@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="t d">
+  <title id="t">RTX PRO 4000 Blackwell SFF Dedicated Vision (Thinking ON) — 1/2/4/8 Images</title>
+  <desc id="d">Eight simultaneous 1280x720 PNG vision requests with thinking ON complete in 16.21 seconds (2.03 s/img, 255.3 tok/s agg, 4,139 tokens) with 100 percent exact accuracy across all 39 images tested.</desc>
+  <rect width="1600" height="1080" fill="#ffffff"/>
+
+  <text x="60" y="70" font-family="DejaVu Sans,Arial,sans-serif" font-size="37" font-weight="700" fill="#0f172a">Dedicated Vision on 70 W SFF (Thinking ON): 1 / 2 / 4 / 8 Images</text>
+  <text x="60" y="112" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#475569">RTX PRO 4000 Blackwell SFF (24 GB, 8×65K int8 KV slots) · Basalt 63b439c9 + DFlash2 · 31 unseen 1280×720 PNGs (cache=0)</text>
+  <text x="60" y="144" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#64748b">Every image verified on 6 fields (Station ID, Color, Status, Temp, Peak Bar, Peak %) · Thinking ON populated 100% · 39/39 exact · Thinking OFF ref: 1.12 s (c1) / 6.81 s (c8)</text>
+
+  <!-- Panel A -->
+  <rect x="60" y="182" width="720" height="408" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="88" y="220" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">A. Concurrent Vision (Thinking ON) — Latency</text>
+  <text x="88" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">Solid = ViT+prefill (~0.56 s) · Faded = total wall incl. ~517 reasoning+reply tokens</text>
+  
+      <text x="161" y="305" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">1 img</text>
+      <rect x="175" y="282" width="62.8" height="36" rx="6" fill="#2563eb" opacity="0.28"/>
+      <rect x="175" y="282" width="11.6" height="36" rx="6" fill="#2563eb"/>
+      <text x="249.8" y="301" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">2.98 s wall</text>
+      <text x="249.8" y="319" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">2.98 s/img · 1/1 exact</text>
+    
+      <text x="161" y="379" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">2 imgs</text>
+      <rect x="175" y="356" width="116.8" height="36" rx="6" fill="#0284c7" opacity="0.28"/>
+      <rect x="175" y="356" width="11.8" height="36" rx="6" fill="#0284c7"/>
+      <text x="303.8" y="375" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">5.54 s wall</text>
+      <text x="303.8" y="393" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">2.77 s/img · 2/2 exact</text>
+    
+      <text x="161" y="453" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">4 imgs</text>
+      <rect x="175" y="430" width="205.5" height="36" rx="6" fill="#0d9488" opacity="0.28"/>
+      <rect x="175" y="430" width="11.6" height="36" rx="6" fill="#0d9488"/>
+      <text x="392.5" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">9.75 s wall</text>
+      <text x="392.5" y="467" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">2.44 s/img · 4/4 exact</text>
+    
+      <text x="161" y="527" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">8 imgs</text>
+      <rect x="175" y="504" width="341.7" height="36" rx="6" fill="#16a34a" opacity="0.28"/>
+      <rect x="175" y="504" width="11.8" height="36" rx="6" fill="#16a34a"/>
+      <text x="528.7" y="523" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">16.21 s wall</text>
+      <text x="528.7" y="541" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">2.03 s/img · 8/8 exact</text>
+    
+
+  <!-- Panel B -->
+  <rect x="820" y="182" width="720" height="408" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="848" y="220" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">B. Concurrent Vision (Thinking ON) — Throughput</text>
+  <text x="848" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">Aggregate end-to-end tok/s (incl. ViT encode + network RTT) · DFlash2 55–74.7% acc</text>
+  
+      <text x="921" y="305" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">1 img</text>
+      <rect x="935" y="282" width="231.4" height="36" rx="6" fill="#2563eb"/>
+      <text x="1178.4" y="301" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">178.0 tok/s</text>
+      <text x="1178.4" y="319" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">239.8/stream · 530 tok</text>
+    
+      <text x="921" y="379" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">2 imgs</text>
+      <rect x="935" y="356" width="223.7" height="36" rx="6" fill="#0284c7"/>
+      <text x="1170.7" y="375" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">172.1 tok/s</text>
+      <text x="1170.7" y="393" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">122.5/stream · 954 tok</text>
+    
+      <text x="921" y="453" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">4 imgs</text>
+      <rect x="935" y="430" width="280.2" height="36" rx="6" fill="#0d9488"/>
+      <text x="1227.2" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">215.5 tok/s</text>
+      <text x="1227.2" y="467" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">74.3/stream · 2,100 tok</text>
+    
+      <text x="921" y="527" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">8 imgs</text>
+      <rect x="935" y="504" width="331.9" height="36" rx="6" fill="#16a34a"/>
+      <text x="1278.9" y="523" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">255.3 tok/s</text>
+      <text x="1278.9" y="541" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">45.4/stream · 4,139 tok</text>
+    
+
+  <!-- Panel C -->
+  <rect x="60" y="616" width="1480" height="378" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="88" y="654" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">C. Multi-Image Single Prompt (Thinking ON · 1 / 2 / 4 / 8 unseen 720p PNGs)</text>
+  <text x="88" y="680" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">Solid = ViT + prefill (~441 ms/image at 8 imgs) · Faded = total wall time incl. reasoning + structured output · 234–272 tok/s decode</text>
+  
+      <text x="310" y="722" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">1 img in 1 prompt</text>
+      <text x="310" y="741" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">954 prompt tok</text>
+      <rect x="330" y="704" width="173.2" height="36" rx="6" fill="#2563eb" opacity="0.28"/>
+      <rect x="330" y="704" width="42.0" height="36" rx="6" fill="#2563eb"/>
+      <text x="519.2" y="723" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">2.35 s total  (ViT+prefill 0.57 s)</text>
+      <text x="519.2" y="741" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#475569">234.1 tok/s decode · 369 tok incl. thinking · 1/1 exact</text>
+    
+      <text x="310" y="790" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">2 imgs in 1 prompt</text>
+      <text x="310" y="809" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">1,836 prompt tok</text>
+      <rect x="330" y="772" width="245.4" height="36" rx="6" fill="#0284c7" opacity="0.28"/>
+      <rect x="330" y="772" width="72.2" height="36" rx="6" fill="#0284c7"/>
+      <text x="591.4" y="791" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">3.33 s total  (ViT+prefill 0.98 s)</text>
+      <text x="591.4" y="809" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#475569">271.7 tok/s decode · 543 tok incl. thinking · 2/2 exact</text>
+    
+      <text x="310" y="858" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">4 imgs in 1 prompt</text>
+      <text x="310" y="877" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">3,600 prompt tok</text>
+      <rect x="330" y="840" width="353.7" height="36" rx="6" fill="#0d9488" opacity="0.28"/>
+      <rect x="330" y="840" width="134.1" height="36" rx="6" fill="#0d9488"/>
+      <text x="699.7" y="859" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">4.80 s total  (ViT+prefill 1.82 s)</text>
+      <text x="699.7" y="877" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#475569">252.9 tok/s decode · 589 tok incl. thinking · 4/4 exact</text>
+    
+      <text x="310" y="926" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b">8 imgs in 1 prompt</text>
+      <text x="310" y="945" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#64748b">7,128 prompt tok</text>
+      <rect x="330" y="908" width="618.2" height="36" rx="6" fill="#16a34a" opacity="0.28"/>
+      <rect x="330" y="908" width="260.1" height="36" rx="6" fill="#16a34a"/>
+      <text x="964.2" y="927" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">8.39 s total  (ViT+prefill 3.53 s)</text>
+      <text x="964.2" y="945" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#475569">268.2 tok/s decode · 975 tok incl. thinking · 8/8 exact</text>
+    
+
+  <text x="60" y="1038" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#64748b">Measured 2026-12-07 on RTX PRO 4000 Blackwell SFF (24 GB, 70 W TDP, 8×65K int8 KV slots, 22.2 / 24.5 GiB VRAM) · Qwen4-35B-A3B-UNCENSORED-NVFP4 + DFlash2</text>
+</svg>

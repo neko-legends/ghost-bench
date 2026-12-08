@@ -1,0 +1,19 @@
+[Unit]
+Description=Qwen4-35B-A3B-UNCENSORED-NVFP4 (Basalt + DFlash2, 8x65K ctx, vision) on RTX PRO 4000 Blackwell SFF (:8003)
+After=default.target network-online.target
+ConditionPathExists=%h/qwen4-basalt/basalt/bin/basalt
+ConditionPathExists=%h/qwen4-basalt/models/Qwen4-35B-A3B-UNCENSORED-NVFP4.basalt
+
+[Service]
+Type=simple
+WorkingDirectory=%h/qwen4-basalt/basalt
+ExecStart=%h/qwen4-basalt/serve.sh
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30s
+Nice=5
+# Optional: uncomment if your user session allows higher memlock limits to pin the 20.3 GiB PLE table
+# LimitMEMLOCK=infinity
+
+[Install]
+WantedBy=default.target

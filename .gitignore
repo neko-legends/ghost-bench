@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.basalt
+models/dflash2/
+bench_images/

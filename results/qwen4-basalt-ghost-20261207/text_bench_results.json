@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell SFF Edition",
+  "vram_total_mib": 24467,
+  "vram_used_mib_131k_text_run": 21678,
+  "vram_free_mib_131k_text_run": 2370,
+  "power_limit_w": 70.0,
+  "power_draw_load_w": 69.99,
+  "temp_load_c": 70.84,
+  "engine": "Basalt v0.6.2 (Maxrio9/basalt qwen4-nvfp4-rtx5090 @ 63b439c9, sm_120)",
+  "model": "dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4",
+  "drafter": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "settings": {
+    "temperature": 0,
+    "enable_thinking": false,
+    "kv": "int8",
+    "ple_io": "ram",
+    "vision": "dynamic",
+    "resident_experts": "10240/10240"
+  },
+  "runs": {
+    "warmup": { "prompt_n": 28, "pred_n": 2, "wall_s": 0.475, "decode_tps": 241.0, "e2e_tps": 4.2, "prefill_tps": 224.7, "draft_acc": "0/0" },
+    "prose_c1": { "prompt_n": 51, "pred_n": 256, "wall_s": 1.521, "decode_tps": 182.2, "e2e_tps": 168.3, "prefill_tps": 450.9, "draft_acc": "148/261" },
+    "code_c1": { "prompt_n": 56, "pred_n": 320, "wall_s": 1.356, "decode_tps": 261.9, "e2e_tps": 236.0, "prefill_tps": 426.2, "draft_acc": "244/338" },
+    "json_c1": { "prompt_n": 69, "pred_n": 320, "wall_s": 1.362, "decode_tps": 265.8, "e2e_tps": 235.0, "prefill_tps": 444.0, "draft_acc": "246/359" },
+    "file_edit_c1": { "prompt_n": 2135, "pred_n": 2070, "wall_s": 5.81, "decode_tps": 393.3, "e2e_tps": 356.3, "prefill_tps": 3982.5, "draft_acc": "1803/1826" },
+    "prefill_5660": { "prompt_n": 5660, "pred_n": 41, "wall_s": 1.419, "decode_tps": 190.8, "e2e_tps": 28.9, "prefill_tps": 4710.4, "draft_acc": "26/35" },
+    "prose_batch_c4": { "wall_s": 4.024, "total_tok": 1024, "agg_e2e_tps": 254.4, "avg_stream_tps": 69.9 },
+    "code_batch_c4": { "wall_s": 4.168, "total_tok": 1280, "agg_e2e_tps": 307.1, "avg_stream_tps": 89.1 },
+    "vision_512": { "wall_s": 0.726, "pred_n": 66, "decode_tps": 208.9 }
+  }
+}
