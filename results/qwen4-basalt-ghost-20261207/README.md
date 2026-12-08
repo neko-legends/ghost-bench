@@ -55,11 +55,12 @@ Measured on the live `8 × 65K` elastic `int8` KV configuration (`22,236 / 24,46
 | `4 imgs` | `3,600` | `1.82 s` | **`4.80 s`** | `252.9 tok/s` | `589` | **`4/4`** |
 | `8 imgs` | `7,128` | `3.53 s` (`441 ms/img`) | **`8.39 s`** | **`268.2 tok/s`** | `975` | **`8/8`** |
 
-### C. Concurrent Vision Reference (Thinking OFF — `c=1` & `c=8`)
+### C. Concurrent Vision Reference (Thinking OFF — `c=1`, `c=4`, & `c=8`)
 
 | Concurrency | Wall Time | Time / Image | Avg ViT+Prefill | Per-Stream Decode | Aggregate E2E | Total Output Tok | DFlash2 Accept | Exact Accuracy |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `c=1` (1 img) | **`1.12 s`** | `1.12 s/img` | `571.6 ms` | `211.5 tok/s` | `98.9 tok/s` | `111` | `63.0%` | **`1/1`** |
+| `c=4` (4 imgs) | **`3.59 s`** | **`0.90 s/img`** | `562.9 ms` | `58.5 tok/s` | `113.1 tok/s` | `406` | — | **`4/4`** |
 | `c=8` (8 imgs) | **`6.81 s`** | **`0.85 s/img`** | `579.6 ms` | `28.9 tok/s` | `115.5 tok/s` | `786` | `72.5%` | **`8/8`** |
 
 Raw JSON receipt: [`ghost_vision_results.json`](ghost_vision_results.json)

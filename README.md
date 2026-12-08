@@ -41,6 +41,8 @@ One low-profile 70 W Blackwell SFF workstation card (`24,467 MiB` GDDR7, `sm_120
   - **Full vision quality suite:** **`71/71` (`100%`)** single-image (`51/51` standard + `20/20` hard) + **`32/32` (`100%`)** pair/multi-turn (`16/16` cold + `16/16` two-turn) in both **Thinking ON** (`0.939 s` median, `0.277 s` TTFT; blind control `2/37`) and **Thinking OFF** (`0.636 s` median, `0.294 s` TTFT).
 - **Full recipe, operator CLI & raw receipts:** **[`models/qwen4-35b-a3b-uncensored/README.md`](models/qwen4-35b-a3b-uncensored/README.md)** · **[`results/qwen4-basalt-ghost-20261207/README.md`](results/qwen4-basalt-ghost-20261207/README.md)** · [`scripts/qwen4-basalt-ghost.sh`](scripts/qwen4-basalt-ghost.sh) · [`configs/qwen4exp-40x256.prof`](configs/qwen4exp-40x256.prof) · [`text_bench_results.json`](results/qwen4-basalt-ghost-20261207/text_bench_results.json) · [`ghost_vision_results.json`](results/qwen4-basalt-ghost-20261207/ghost_vision_results.json).
 
+<img src="docs/images/ghost-rtx4000-vision-plain-english-20261207.svg" alt="Plain-English vision speed on 70 W RTX PRO 4000 SFF: 1 image takes 1.12 s Thinking OFF or 2.98 s Thinking ON; 4 images at once take 3.59 s Thinking OFF or 9.75 s Thinking ON" width="100%">
+
 <img src="docs/images/ghost-rtx4000-text-and-efficiency-20261207.svg" alt="RTX PRO 4000 Blackwell SFF (70 W) Qwen4-35B-A3B speed and power efficiency: 182 to 393 tok/s, 307 tok/s 4-way code batch (4.4 tok/s/W), 4,710 tok/s cold prefill" width="100%">
 
 <img src="docs/images/ghost-rtx4000-vision-thinking-on-20261207.svg" alt="RTX PRO 4000 Blackwell SFF dedicated vision with thinking ON: 1, 2, 4, and 8 concurrent 720p images and multi-image prompts with 100 percent exact accuracy" width="100%">
